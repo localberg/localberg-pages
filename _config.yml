@@ -1,0 +1,12 @@
+title: Localberg
+description: >-
+  Articles from Localberg, localberg.com.
+url: https://localberg.github.io
+baseurl: /localberg-pages
+theme: minima
+permalink: /:year/:month/:day/:title/
+future: true
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
